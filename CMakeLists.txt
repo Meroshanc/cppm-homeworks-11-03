@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.22.0)
 project(11-03)
 add_library(LeaverLibDynamic SHARED Leaver.h Leaver.cpp)
+target_compile_definitions(LeaverLibDynamic PRIVATE LEAVERLIBDYNAMIC_EXPORTS)
 add_executable(11-03Exe Main.cpp)
  target_link_libraries(11-03Exe LeaverLibDynamic)
